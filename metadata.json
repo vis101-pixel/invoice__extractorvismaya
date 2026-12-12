@@ -1,0 +1,6 @@
+{
+  "name": "Invoice & Receipt Data Extractor",
+  "description": "Full-stack web application for extracting structured data from invoices and receipts using Google Gemini AI, with Zod schema validation, deterministic math verification, side-by-side editing, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
